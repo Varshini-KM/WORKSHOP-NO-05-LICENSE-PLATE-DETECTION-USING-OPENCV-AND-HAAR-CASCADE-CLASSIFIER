@@ -7,7 +7,7 @@ To implement a License Plate Detection system using OpenCV and Haar Cascade Clas
 ## Software Used
 Python 3.7 or above  
 OpenCV (opencv-python)  
-NumPy  
+NumPy   
 Matplotlib  
 Jupyter Notebook (Anaconda)  
 Haar Cascade File: haarcascade_russian_plate_number.xml
